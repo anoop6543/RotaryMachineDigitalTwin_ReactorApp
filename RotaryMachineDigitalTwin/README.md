@@ -1,4 +1,4 @@
-# MyReactorApp - Rotary Machine Demo (UI + Backend MVVM)
+# RotaryMachineDigitalTwin - Rotary Machine Demo (UI + Backend MVVM)
 
 This app extends the basic Microsoft.UI.Reactor starter into a structured machine simulation with separated UI and backend logic.
 
@@ -33,8 +33,8 @@ This app extends the basic Microsoft.UI.Reactor starter into a structured machin
 
 ## Run
 From solution root:
-- Build and run the `MyReactorApp` project in Visual Studio, or
-- `dotnet build MyReactorApp.sln`
+- Build and run the `RotaryMachineDigitalTwin` project in Visual Studio, or
+- `dotnet build RotaryMachineDigitalTwin.sln`
 
 ## Notes
 This is a simulation-first implementation intended as a foundation for future PLC/robot integration.

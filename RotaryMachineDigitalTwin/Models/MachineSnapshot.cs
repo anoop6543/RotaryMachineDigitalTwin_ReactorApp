@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace MyReactorApp.Models;
+namespace RotaryMachineDigitalTwin.Models;
 
 internal sealed record MachineSnapshot(
     bool IsRunning,

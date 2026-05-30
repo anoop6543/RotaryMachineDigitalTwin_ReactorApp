@@ -1,4 +1,4 @@
-# Architecture - MyReactorApp Rotary System
+# Architecture - RotaryMachineDigitalTwin Rotary System
 
 ## Overview
 The solution follows a light MVVM pattern suitable for Reactor apps:

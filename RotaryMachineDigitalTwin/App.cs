@@ -6,11 +6,11 @@ using System.Threading.Tasks;
 using Microsoft.UI.Reactor;
 using Microsoft.UI.Reactor.Core;
 using Microsoft.UI.Xaml;
-using MyReactorApp.Models;
-using MyReactorApp.ViewModels;
+using RotaryMachineDigitalTwin.Models;
+using RotaryMachineDigitalTwin.ViewModels;
 using static Microsoft.UI.Reactor.Factories;
 
-ReactorApp.Run<App>("MyReactorApp", width: 1380, height: 860);
+ReactorApp.Run<App>("RotaryMachineDigitalTwin", width: 1380, height: 860);
 
 class App : Component
 {

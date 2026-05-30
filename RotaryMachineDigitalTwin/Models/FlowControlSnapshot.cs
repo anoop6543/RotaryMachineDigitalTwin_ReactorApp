@@ -1,4 +1,4 @@
-namespace MyReactorApp.Models;
+namespace RotaryMachineDigitalTwin.Models;
 
 internal sealed record FlowControlSnapshot(
     FlowControlMode Mode,

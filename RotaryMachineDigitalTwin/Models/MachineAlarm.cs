@@ -1,6 +1,6 @@
 using System;
 
-namespace MyReactorApp.Models;
+namespace RotaryMachineDigitalTwin.Models;
 
 internal sealed record MachineAlarm(
     string Code,

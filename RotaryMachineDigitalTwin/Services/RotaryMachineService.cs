@@ -1,8 +1,8 @@
 using System;
 using System.Collections.Generic;
-using MyReactorApp.Models;
+using RotaryMachineDigitalTwin.Models;
 
-namespace MyReactorApp.Services;
+namespace RotaryMachineDigitalTwin.Services;
 
 internal sealed class RotaryMachineService
 {

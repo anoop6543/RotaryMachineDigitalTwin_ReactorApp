@@ -1,7 +1,7 @@
-using MyReactorApp.Models;
-using MyReactorApp.Services;
+using RotaryMachineDigitalTwin.Models;
+using RotaryMachineDigitalTwin.Services;
 
-namespace MyReactorApp.ViewModels;
+namespace RotaryMachineDigitalTwin.ViewModels;
 
 internal sealed class RotaryMachineViewModel
 {

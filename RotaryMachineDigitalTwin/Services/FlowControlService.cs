@@ -1,7 +1,7 @@
 using System;
-using MyReactorApp.Models;
+using RotaryMachineDigitalTwin.Models;
 
-namespace MyReactorApp.Services;
+namespace RotaryMachineDigitalTwin.Services;
 
 internal sealed class FlowControlService
 {

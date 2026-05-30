@@ -1,4 +1,4 @@
-namespace MyReactorApp.Models;
+namespace RotaryMachineDigitalTwin.Models;
 
 internal enum AnalogSignalDiagnostic
 {
